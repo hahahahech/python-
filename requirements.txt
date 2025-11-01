@@ -1,0 +1,10 @@
+# 项目依赖
+# 注意：以下模块均为Python标准库，无需额外安装
+
+# tkinter - Python标准GUI库（Python 3.x已内置）
+# random - Python标准库，用于生成随机数
+# time - Python标准库，用于时间相关操作
+# threading - Python标准库，用于多线程操作
+
+# 若需要将脚本打包为可执行文件，可以使用PyInstaller
+# pyinstaller==5.13.0  # 可选：用于将Python脚本打包为exe文件
